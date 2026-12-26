@@ -1,0 +1,19 @@
+Welcome to SmileCare Dental Clinic.
+
+SmileCare Dental Clinic is a sample dental healthcare center.
+
+The clinic is open Monday to Saturday from 9:00 AM to 6:00 PM.
+
+The clinic is closed on Sundays.
+
+Patients can book appointments by calling the clinic or visiting the reception desk.
+
+The clinic provides dental cleaning, tooth extraction, root canal treatment, and general dental checkups.
+
+Patients should arrive 15 minutes before their scheduled appointment.
+
+Appointment cancellations should be made at least 24 hours in advance.
+
+The clinic accepts cash, debit cards, and credit cards.
+
+For emergencies, patients should contact the clinic directly during working hours.
