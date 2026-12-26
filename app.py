@@ -12,7 +12,7 @@ def load_model():
 
 def load_documents():
     documents = []
-    folder = Path("documents")
+    folder = Path(__file__).resolve().parent
 
     for file in sorted(folder.glob("*.txt")):
         text = file.read_text(encoding="utf-8")
