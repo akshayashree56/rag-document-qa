@@ -38,4 +38,5 @@ if not documents:
 model = load_model()
 
 @st.cache_resource
-def create_embeddings(texts
+def create_embeddings(texts):
+    return model.encode(texts, convert_to_tensor=True)
